@@ -1,0 +1,36 @@
+<!DOCTYPLE html> 
+<hthml>
+<head>
+           <title>Profolio</title>
+</head>
+<body>
+
+<h1>Andrea Veronica Simballa</h1>
+
+<img src="project.jpg" width="200" height="200">
+
+<p>Age:20</p>
+<hr>
+
+<ul>
+<li> Playing Game</li>
+<li> Wacthing Movies</li>
+<li> Listening the Music</li>
+</ul>
+
+<a href="mailto:AndreaVSimballa2006@gmail.com">Send an email</a>
+
+ <h1>Login Form<h1>
+<from>
+<input type="text" placeholder="Name" autofocus>
+<br><br>
+<input type="email" placeholder="Email">
+<br><br>
+<textarea placeholder="Message"></textarea>
+<br><br>
+
+<input type="submit" value="Login"> 
+</form>
+
+</body>
+<html>
