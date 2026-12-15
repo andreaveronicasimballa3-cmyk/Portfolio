@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login Form</title>
+</head>
+<body>
+
+<h2>Login Form</h2>
+
+Username:
+<input type="text" id="username">
+<br><br>
+
+Password:
+<input type="password" id="password">
+<br><br>
+
+<button onclick="login()" id="loginBtn">Login</button>
+
+<p id="message"></p>
+<p id="attempts"></p>
+
+<script>
+let correctUsername = "admin";
+let correctPassword = "12345";
+let count = 0;
+
+function login() {
+
+let username = document.getElementById("username").value;
+let password = document.getElementById("password").value;
+
+if (username == correctUsername && password == correctPassword) {
+document.getElementById("message").innerHTML = "Login Successful!";
+document.getElementById("attempts").innerHTML = "";
+}
+else {
+count++;
+
+document.getElementById("message").innerHTML = "Invalid credentials.";
+
+if (count < 3) {
+document.getElementById("attempts").innerHTML =
+"Attempts left: " + (3 - count);
+}
+else {
+document.getElementById("attempts").innerHTML =
+"Maximum attempts reached. Login disabled.";
+
+document.getElementById("loginBtn").disabled = true;
+}
+}
+}
+</script>
+
+</body>
+</html>
